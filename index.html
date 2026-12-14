@@ -142,6 +142,10 @@ footer a{color:#fff}
 .col-list>li{display:flex}
 .col-list .card{height:auto;width:100%}
 .col-list .empty{grid-column:1/-1}
+.col-list .sub{grid-column:1/-1;display:block;margin-top:.4rem}
+.col-list .sub:first-child{margin-top:0}
+.sub h4{margin:0;padding-bottom:.4rem;border-bottom:2px solid var(--bd);font-size:1.05rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.sub .sn{color:var(--mu);font-size:.85rem;font-weight:600;margin-left:auto}
 .col-list .rel{grid-column:1/-1;margin-top:.4rem;padding-top:.8rem;border-top:2px dashed var(--bd);font-weight:700;color:var(--mu)}
 .col-list .rel span{font-weight:400;font-size:.9rem;margin-left:.4rem}
 .rm{border:0;background:none;color:var(--pr);font-weight:600;font-size:.9rem;padding:.2rem 0;min-height:0;text-decoration:underline;cursor:pointer}
@@ -597,7 +601,7 @@ const R=[
     "t": "",
     "d": "My research project investigates how the bacterial cell-division protein FtsZ is structurally organized and regulated by the ClpP protease system in pathogenic Leptospira interrogans serovar Copenhageni.",
     "k": [
-      "Infection biology"
+      "Infection Biology", "One Health", "Zoonosis", "Comparative Oncology"
     ],
     "ph": "1ikSwQ8vT6LUVvkjE-KBjoNMYMpx0ch7x",
     "cv": "1u1RA4WAsfUzjCHe-zaGiD9acmkK6P3aC"
@@ -766,8 +770,8 @@ const R=[
     "b": "2025-2027",
     "s": "Biotechnology",
     "p": [
-      { "t": "Machine Learning-based genotype prediction for Newcastle Disease Virus", "d": "" },
-      { "t": "Evolution Dynamics, Codon Usage Bias and Recombination in Newcastle Disease Virus", "d": "I am using computational biology and machine learning to solve key challenges in virology. My work focuses on predicting Newcastle Disease Virus genotypes with ML models. I am also studying its evolutionary dynamics, codon usage bias, and recombination patterns. By integrating sequence analysis with predictive algorithms, I aim to better understand viral evolution. This research helps improve surveillance and control strategies for NDV." } 
+      { "t": "Machine Learning-based genotype prediction for Newcastle Disease Virus.", "d": "" },
+      { "t": "Evolution Dynamics, Codon Usage Bias and Recombination in Newcastle Disease Virus.", "d": "I am using computational biology and machine learning to solve key challenges in virology. My work focuses on predicting Newcastle Disease Virus genotypes with ML models. I am also studying its evolutionary dynamics, codon usage bias, and recombination patterns. By integrating sequence analysis with predictive algorithms, I aim to better understand viral evolution. This research helps improve surveillance and control strategies for NDV." } 
     ],
     "k": [
       "Computational Biology", "Bioinformatics","Machine Learning", "Data Analysis", "Virology", "Systems Biology", "Mathematical Modeling"
@@ -990,10 +994,10 @@ const R=[
       "t": "",
       "d": "",
       "k": [
-          "Molecular Biology"
+          "Molecular Biology","Nanobiotechnology","Fermentation Technology","Computational Biology"
       ],
       "ph": "1fJ2Civl29S-Yi-L9GsOee1qZzDW0s6rR",
-      "cv": "128RqzYti7TEvplbthCoT6xmFrj8_QX3X"
+      "cv": ""
   },
 
   // ========== Angela Anna Jossy ==========
@@ -1024,7 +1028,7 @@ const R=[
       "e": "aniket.ghorai@iitg.ac.in",
       "b": "2026-2028",
       "s": "Biotechnology",
-      "t": "Impact of Acetamiprid—A Neonicotinoid Insecticide—on Two Model Plant Species.",
+      "t": "Impact of Acetamiprid: A Neonicotinoid Insecticide-on Two Model Plant Species.",
       "d": "",
       "k": [
           "Computational Biology",
@@ -1095,7 +1099,23 @@ const R=[
       "ph": "1yoQWzqA-_rRXatgV55DQqLvKgozHxVCm",
       "cv": "1DO3UE3opIyPiIFNYXYLxeOVRfjGB4RYw"
   },
-
+  // ========== Apratim Goswami ==========
+  {
+      "n": "Apratim Goswami",
+      "roll": "254106005",
+      "e": "apratim.goswami@iitg.ac.in",
+      "b": "2025-2027",
+      "s": "Biotechnology",   
+      "p": [
+      { "t": " Investigating the Role of Beta-Catenin in Acute Myeloid Leukemia.", "d": "" },
+      { "t": "Investigating the role of β-catenin signalling in the development of Cytarabine resistance in Acute Myeloid Leukemia (AML)." } 
+    ],
+    "k": [
+      "Molecular and cellular biology","Cancer biology"
+    ],
+    "ph": "1_qc76RvM6InQf-JDdDkrzjPBMslduILt",
+    "cv": "1E--0H7bY1SKfcUHBR4wyHFT0nWJtXbvJ"
+  },
   // ========== Ashwani ==========
   {
       "n": "Ashwani",
@@ -1636,7 +1656,7 @@ const R=[
       "b": "2026-2028",
       "s": "Biotechnology",
       "t": "Investigation of GCK-MODY prevalence in Assam with associated genotypic and phenotypic characteristics ( BTech Final year thesis).",
-      "d": "",
+      "d": "This study aims to evaluate the prevalence and clinical characteristics of MODY among young diabetic patients. A total of 23 individuals with diabetes onset were included. Performed genomic DNA extraction, primer design and optimization for GCK, PCR amplification, and analysed clinical parameters including FBS, HbA1c, LDL, cholesterol and triglycerides for MODY screening. Genomic DNA extraction following PCR results revealed that 9 out of 23 patients had SNPs related to GCK-MODY. Further the analysis of gene mutations and clinical variability in MODY cases was the focus of this study. It was observed that the clinical features varied significantly between the MODY (+) groups and MODY (-) groups when compared with the control groups. Additionally, LDL level significantly corelated (p =0.03) between the genotype and phenotype for GCK MODY. These insights may help pave the way for early and cost-effective detection of GCK-MODY.",
       "k": [
           "Computational Biology",
           "Nanobiotechnology",
@@ -1681,10 +1701,10 @@ const R=[
       "e": "sudip.bhowmik@iitg.ac.in",
       "b": "2026-2028",
       "s": "Biotechnology",
-      "t": "",
+      "t": "Impact of Acetamiprid - An Insecticide of Neonicotinoid group on two Model Plant Species:Morphometric, Biochemical & cytological Analysis.",
       "d": "",
       "k": [
-          "Molecular Biology"
+          "Molecular Biology", "Fermentation Technology", "Cancer biology", "Bioinformatics", "Computational biology"
       ],
       "ph": "11dPAYykQwVOGj9rAhXWAYR2MD0vUlk9a",
       "cv": "1xTxjxEvdUwC6DDhAFJ9kKRKMkuwUWewj"
@@ -1843,11 +1863,13 @@ function search(q,k,b2){
 }
 // Live strength counts for the Why-hire section (computed from the candidate data above)
 (function(){const n=Ts=>C.filter(c=>Ts.some(T=>c.tp[T]!==undefined)).length;
- const items=[[106,`M.Tech candidates (Batches 2025-2027 and 2026-2028): ${86} in Biotechnology and ${20} in Bioengineering.`],
+ const items=[[106,`M.Tech candidates (Batches 2025-2027 and 2026-2028): 86 in Biotechnology and 20 in Bioengineering.`],
  [n(["Molecular & cell biology","Cancer biology","Genetic engineering"]),"With interests in molecular and cell biology, cancer biology and genetic engineering."],
  [n(["Computational biology"]),"Working in computational biology and bioinformatics."],
  [n(["Bioprocess & fermentation","Nanobiotechnology"]),"Working in bioprocess, fermentation and nanobiotechnology."]];
  $("proof").innerHTML=items.map(([k,t])=>`<li><strong>${k}</strong>${t}</li>`).join("")})();
+const TRK=[["Biotechnology","t1","◆ BT"],["Bioengineering","t2","● BE"]];
+function grp(list,B){return TRK.map(([T,cl,ic])=>{const a=list.filter(c=>c.track===T);if(!a.length)return "";const n=C.filter(c=>c.batch===B&&c.track===T).length;return `<li class="sub"><h4><span class="track ${cl}">${ic}</span> M.Tech in ${T}<span class="sn">${a.length} of ${n} shown</span></h4></li>`+a.map(card).join("")}).join("")}
 function render(){
  const q=$("q").value.trim().toLowerCase(),k=$("kw").value.trim().toLowerCase(),sel=$("ba").value,{d,r,tp}=search(q,k,sel);
  $("count").textContent=`${d.length} of ${sel?C.filter(c=>c.batch===sel).length:C.length} candidates shown`+(r.length?` · ${r.length} related`:"");
@@ -1855,7 +1877,7 @@ function render(){
   $(id).hidden=!!sel&&sel!==B;
   const all=C.filter(c=>c.batch===B).length,l=d.filter(c=>c.batch===B),rl=r.filter(c=>c.batch===B);
   $("cnt-"+id).textContent=`${l.length} of ${all} shown`+(rl.length?` · ${rl.length} related`:"");
-  $("res-"+id).innerHTML=(l.length?l.map(card).join(""):(rl.length?"":`<li class="empty">No candidates match here. Try a broader search.</li>`))+(rl.length?`<li class="rel">Related profiles <span>(similar area: ${esc(tp.join(", "))})</span></li>`+rl.map(card).join(""):"");
+  $("res-"+id).innerHTML=(l.length?grp(l,B):(rl.length?"":`<li class="empty">No candidates match here. Try a broader search.</li>`))+(rl.length?`<li class="rel">Related profiles <span>(similar area: ${esc(tp.join(", "))})</span></li>`+rl.map(card).join(""):"");
  });
 }
 ["q","kw","ba"].forEach(i=>$(i).addEventListener("input",render));
@@ -1910,12 +1932,15 @@ const A=[
   ["Sourav Paul, IAVPHS (2026)."],
   ["Deborshi Aditya, TRPHD (2026)."]
  ]},
- {cat:"Publication", c:"#0a5bd6", t:"", rows:[
+ {cat:"Publications", c:"#0a5bd6", t:"", rows:[
   ["Pooja Agarwal, 2 research papers (2026)."],
+  ["Virat Vaibhav, 1 research paper (2026)."],
   ["Sourav Paul, 1 research paper (PeerJ) and 1 review paper (Wiley) (2025)."]   // placeholder
  ]},
- {cat:"Fellowship or scholarship", c:"#06783D", t:"", rows:[
-  ["Sanchita Ajaykumar Shrivas, received the Pratibha- Eaton's Excellence Award (2026)." ]   // placeholder
+ {cat:"Fellowship or scholarships", c:"#06783D", t:"", rows:[
+  ["Sanchita Ajaykumar Shrivas, received the Pratibha- Eaton's Excellence Award (2026)." ],
+  ["Sourav Paul, Next Gen Scientists Foundation Fellowship (2026)."],
+  ["Pooja Agarwal, Priyakrishna and Monisha Bhattacharya Fellowship (2026)."]
  ]}];
 $("agrid").innerHTML=A.map(a=>`<li><article class="ac" style="--c:${esc(a.c)}"><span class="cat">${esc(a.cat)}</span><h3>${esc(a.t)}</h3>${a.rows.map(r=>`<p class="who">${esc(r[0])}</p>${r[1]?`<p class="ev">${esc(r[1])}</p>`:""}`).join("")}</article></li>`).join("");
 render();
